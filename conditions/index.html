@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GabCore : conditions d'utilisation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sobre, clair, honnête : les règles d'un petit bot privé, pas un contrat d'entreprise
+   IDEA: la fiche pliée qu'on glisse dans le règlement d'un club (sœur de la page de confidentialité)
+   PICTURE: l'encadré « En bref » en tête, il répond à l'essentiel
+   COLOUR and TYPE: blanc et encre, violet du serveur en seul accent ; Source Serif 4 + Inter
+   LAYOUT: une colonne de lecture */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121016);--ink:light-dark(#1b1820,#ece8f2);--mut:light-dark(#5d5866,#a49eae);--line:light-dark(#e6e2ec,#2c2834);--acc:light-dark(#7a2fd6,#c79bff);--soft:light-dark(#f6f1fd,#1c1724)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1{font:600 clamp(32px,5vw,44px)/1.05 "Source Serif 4",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:600 22px/1.2 "Source Serif 4",Georgia,serif;margin:40px 0 10px}
+.lead{font-size:17px;color:var(--mut);margin:0 0 28px}
+.court{background:var(--soft);border-radius:10px;padding:16px 20px;margin:0 0 28px}
+.court b{color:var(--acc)}
+ul{padding-left:20px}li{margin:4px 0}
+.pied{margin-top:44px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mut);font-size:13px;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical-align:top}
+td:last-child{font-weight:600}
+a{color:var(--acc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut);font-weight:400}}
+.nav{font-size:14px;margin:0 0 24px}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<main>
+<p class="nav"><a href="../">GabCore</a> · <a href="../conditions/">Conditions d'utilisation</a> · <a href="../confidentialite/">Confidentialité</a></p>
+<h1>Conditions d'utilisation de GabCore</h1>
+<p class="lead">GabCore est un bot Discord privé, gratuit, utilisé sur quelques serveurs choisis par son propriétaire (Gab). En l'utilisant, tu acceptes ces règles simples.</p>
+
+<div class="court"><b>En bref :</b> le bot aide le staff à modérer et annonce des lives et des vidéos. Il est fourni tel quel, sans garantie. Il ne sanctionne jamais personne tout seul et ne publie rien sur tes comptes.</div>
+
+<h2>Qui peut l'utiliser</h2>
+<p>Le bot fonctionne seulement sur les serveurs Discord autorisés par son propriétaire ; il quitte tout autre serveur. Les commandes de réglage sont réservées au staff de chaque serveur. Tu dois respecter les conditions de Discord, et celles de TikTok, Twitch ou YouTube si tu relies un compte.</p>
+
+<h2>Ce que fait le bot</h2>
+<ul>
+<li>Modération : logs, alertes de doubles comptes et de raids, notes et avertissements. Les décisions restent toujours au staff.</li>
+<li>Fonctions du serveur : tickets, rôles, anniversaires, salons vocaux, messages du staff.</li>
+<li>Notifications : annonce dans un salon les lives Twitch et les nouvelles vidéos YouTube ou TikTok des chaînes suivies.</li>
+</ul>
+
+<h2>Connexion avec TikTok</h2>
+<p>Un créateur peut autoriser GabCore avec « Se connecter avec TikTok » pour que ses nouvelles vidéos publiques soient annoncées dans un serveur. Le bot lit seulement son profil de base et la liste de ses vidéos ; il ne publie, ne modifie et ne supprime rien. L'autorisation peut être retirée à tout moment dans les réglages de TikTok ou en le demandant au propriétaire du bot.</p>
+
+<h2>Ce qui est interdit</h2>
+<ul>
+<li>Utiliser le bot pour harceler, tromper ou nuire à quelqu'un.</li>
+<li>Essayer de contourner ses protections, de le surcharger ou d'accéder aux données d'un autre serveur.</li>
+<li>Relier un compte TikTok, Twitch ou YouTube qui n'est pas le tien sans l'accord de son propriétaire.</li>
+</ul>
+
+<h2>Sans garantie</h2>
+<p>Le bot est un projet personnel. Il peut être arrêté, modifié ou indisponible à tout moment, et une annonce peut arriver en retard ou pas du tout. Le propriétaire n'est pas responsable des décisions prises par le staff d'un serveur.</p>
+
+<h2>Tes données</h2>
+<p>Ce que le bot garde, pourquoi et combien de temps est expliqué dans sa <a href="../confidentialite/">page de confidentialité</a>.</p>
+
+<h2>Contact</h2>
+<p>Une question, ou un problème : écris au staff de ton serveur ou au propriétaire du bot sur Discord (Gab).</p>
+
+<p class="pied">Dernière mise à jour : 6 décembre 2026.</p>
+</main>
+</body></html>

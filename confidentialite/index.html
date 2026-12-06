@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GabCore : confidentialité</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sobre, clair, honnête : les règles d'un petit bot privé, pas un contrat d'entreprise
+   IDEA: la fiche pliée qu'on glisse dans le règlement d'un club (sœur de la page de confidentialité)
+   PICTURE: l'encadré « En bref » en tête, il répond à l'essentiel
+   COLOUR and TYPE: blanc et encre, violet du serveur en seul accent ; Source Serif 4 + Inter
+   LAYOUT: une colonne de lecture */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121016);--ink:light-dark(#1b1820,#ece8f2);--mut:light-dark(#5d5866,#a49eae);--line:light-dark(#e6e2ec,#2c2834);--acc:light-dark(#7a2fd6,#c79bff);--soft:light-dark(#f6f1fd,#1c1724)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1{font:600 clamp(32px,5vw,44px)/1.05 "Source Serif 4",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+h2{font:600 22px/1.2 "Source Serif 4",Georgia,serif;margin:40px 0 10px}
+.lead{font-size:17px;color:var(--mut);margin:0 0 28px}
+.court{background:var(--soft);border-radius:10px;padding:16px 20px;margin:0 0 28px}
+.court b{color:var(--acc)}
+ul{padding-left:20px}li{margin:4px 0}
+.pied{margin-top:44px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mut);font-size:13px;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical-align:top}
+td:last-child{font-weight:600}
+a{color:var(--acc)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut);font-weight:400}}
+.nav{font-size:14px;margin:0 0 24px}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<main>
+<p class="nav"><a href="../">GabCore</a> · <a href="../conditions/">Conditions d'utilisation</a> · <a href="../confidentialite/">Confidentialité</a></p>
+<h1>GabCore et tes données</h1>
+<p class="lead">GabCore est le bot de modération privé de quelques serveurs Discord. Voici ce qu'il garde, pourquoi, et combien de temps.</p>
+
+<div class="court"><b>En bref :</b> le bot garde seulement ce qui sert à la modération et aux fonctions du serveur. Rien n'est vendu, partagé ou utilisé pour de la publicité. Le bot ne sanctionne jamais personne tout seul : c'est toujours un humain du staff qui décide.</div>
+
+<h2>Ce que le bot garde</h2>
+<table class="stack">
+<thead><tr><th>Quoi</th><th>Pourquoi</th><th>Combien de temps</th></tr></thead>
+<tbody>
+<tr><td>Texte de tes messages</td><td>Montrer au staff un message supprimé ou modifié</td><td>7 jours</td></tr>
+<tr><td>Images envoyées</td><td>Montrer au staff une image supprimée</td><td>24 heures</td></tr>
+<tr><td>Arrivées et départs (ID, pseudo, âge du compte, avatar)</td><td>Repérer les doubles comptes et les raids</td><td>Tant que le bot est sur le serveur</td></tr>
+<tr><td>Activité (nombre de messages, temps en vocal, dernière fois vu)</td><td>Fiche de membre pour le staff</td><td>Tant que le bot est sur le serveur</td></tr>
+<tr><td>Notes et avertissements du staff</td><td>Suivi de la modération</td><td>Jusqu'à ce que le staff les retire</td></tr>
+<tr><td>Tickets (messages du ticket)</td><td>Garder une trace de la demande et de sa réponse</td><td>Tant que le bot est sur le serveur</td></tr>
+<tr><td>Date d'anniversaire</td><td>La fêter, seulement si tu l'as donnée toi-même</td><td>Jusqu'à ce que tu la retires</td></tr>
+<tr><td>Compte TikTok d'un créateur (jeton d'accès, nom, liste de ses vidéos publiques)</td><td>Annoncer ses nouvelles vidéos dans le serveur, seulement s'il a autorisé le bot lui-même</td><td>Jusqu'à ce qu'il retire l'autorisation ou que le serveur arrête la notif</td></tr>
+<tr><td>Sauvegardes de tout ça</td><td>Pouvoir réparer en cas de problème</td><td>7 jours</td></tr>
+</tbody></table>
+
+<h2>Connexion avec TikTok</h2>
+<p>Un créateur peut autoriser GabCore avec « Se connecter avec TikTok ». Le bot lit alors seulement son nom, son avatar et la liste de ses vidéos publiques, pour annoncer les nouvelles dans le serveur Discord choisi. Il ne publie rien, ne modifie rien sur le compte et ne lit ni les messages ni les données privées. Le créateur peut retirer l'accès quand il veut dans TikTok (Paramètres → Sécurité → Applications autorisées) ou en le demandant au propriétaire du bot : le jeton est alors effacé.</p>
+
+<h2>Ce que le bot ne fait pas</h2>
+<ul>
+<li>Il ne lit pas tes messages privés avec d'autres personnes : il voit seulement les salons du serveur auxquels il a accès.</li>
+<li>Il ne garde ni le texte ni les images des salons qu'un serveur a choisi d'ignorer.</li>
+<li>Il ne donne tes données à personne : pas d'autre service, pas de publicité, pas d'intelligence artificielle.</li>
+<li>Il ne prend aucune sanction automatique.</li>
+</ul>
+
+<h2>Où et qui y a accès</h2>
+<p>Les données sont sur un serveur privé, protégé, qui fait tourner seulement ce bot. Le staff du serveur voit ce qui concerne son serveur à travers les logs et les commandes du bot. Le propriétaire du bot peut accéder aux fichiers pour réparer un problème.</p>
+
+<h2>Quand le bot quitte un serveur</h2>
+<p>Ses données peuvent être effacées entièrement sur demande. Les messages gardés et les images disparaissent de toute façon au bout de 7 jours et de 24 heures.</p>
+
+<h2>Une question, ou effacer tes données</h2>
+<p>Écris au staff de ton serveur ou au propriétaire du bot sur Discord (Gab). On te répond et on efface ce qui peut l'être.</p>
+
+<p class="pied">Dernière mise à jour : 6 décembre 2026 (connexion TikTok ajoutée).</p>
+</main>
+</body></html>
