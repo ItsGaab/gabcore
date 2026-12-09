@@ -27,11 +27,12 @@ td:last-child{font-weight:600}
 a{color:var(--acc)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut);font-weight:400}}
 .nav{font-size:14px;margin:0 0 24px}
+code{font:14px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft);border-radius:4px;padding:1px 5px}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <main>
 <p class="nav"><a href="../">GabCore</a> · <a href="../conditions/">Conditions d'utilisation</a> · <a href="../confidentialite/">Confidentialité</a></p>
 <h1>Conditions d'utilisation de GabCore</h1>
-<p class="lead">GabCore est un bot Discord privé, gratuit, utilisé sur quelques serveurs choisis par son propriétaire (Gab). En l'utilisant, tu acceptes ces règles simples.</p>
+<p class="lead">GabCore est un bot Discord de modération, gratuit pendant sa phase de test, utilisé sur quelques serveurs autorisés par son propriétaire (Gab). En l'utilisant, tu acceptes ces règles simples.</p>
 
 <div class="court"><b>En bref :</b> le bot aide le staff à modérer et annonce des lives et des vidéos. Il est fourni tel quel, sans garantie. Il ne sanctionne jamais personne tout seul et ne publie rien sur tes comptes.</div>
 
@@ -40,10 +41,16 @@ a{color:var(--acc)}
 
 <h2>Ce que fait le bot</h2>
 <ul>
-<li>Modération : logs, alertes de doubles comptes et de raids, notes et avertissements. Les décisions restent toujours au staff.</li>
-<li>Fonctions du serveur : tickets, rôles, anniversaires, salons vocaux, messages du staff.</li>
-<li>Notifications : annonce dans un salon les lives Twitch et les nouvelles vidéos YouTube ou TikTok des chaînes suivies.</li>
+<li>Modération : logs, alertes de doubles comptes et de raids, automod, notes et avertissements. Les décisions restent toujours au staff.</li>
+<li>Fonctions du serveur : tickets, rôles, anniversaires, salons vocaux, messages et commandes du staff.</li>
+<li>Notifications : annonce dans un salon les lives Twitch et les nouvelles vidéos YouTube ou TikTok des chaînes suivies ; Twitch Security signale les nouveaux follows de comptes tout juste créés.</li>
 </ul>
+
+<h2>Le rôle du staff de chaque serveur</h2>
+<p>Le staff choisit les modules allumés, les règle, et prend toutes les décisions de modération (le bot ne fait que proposer). Il prévient ses membres que le bot est là, par exemple avec un lien vers la <a href="../confidentialite/">page de confidentialité</a> dans le règlement.</p>
+
+<h2>Phase de test</h2>
+<p>Pendant le test, le bot est gratuit et change souvent. Le staff peut signaler un problème avec <code>/bug</code> ou proposer une idée avec <code>/idee</code>. Si le bot devient payant plus tard, les serveurs testeurs seront prévenus avant, et rien ne sera facturé sans leur accord.</p>
 
 <h2>Connexion avec TikTok</h2>
 <p>Un créateur peut autoriser GabCore avec « Se connecter avec TikTok » pour que ses nouvelles vidéos publiques soient annoncées dans un serveur. Le bot lit seulement son profil de base et la liste de ses vidéos ; il ne publie, ne modifie et ne supprime rien. L'autorisation peut être retirée à tout moment dans les réglages de TikTok ou en le demandant au propriétaire du bot.</p>
@@ -56,7 +63,7 @@ a{color:var(--acc)}
 </ul>
 
 <h2>Sans garantie</h2>
-<p>Le bot est un projet personnel. Il peut être arrêté, modifié ou indisponible à tout moment, et une annonce peut arriver en retard ou pas du tout. Le propriétaire n'est pas responsable des décisions prises par le staff d'un serveur.</p>
+<p>Le bot est un projet personnel. Il peut être arrêté, modifié ou indisponible à tout moment, et une annonce peut arriver en retard ou pas du tout. Le propriétaire peut retirer l'autorisation d'un serveur, par exemple si ces règles ne sont pas respectées. Il n'est pas responsable des décisions prises par le staff d'un serveur.</p>
 
 <h2>Tes données</h2>
 <p>Ce que le bot garde, pourquoi et combien de temps est expliqué dans sa <a href="../confidentialite/">page de confidentialité</a>.</p>
@@ -64,6 +71,6 @@ a{color:var(--acc)}
 <h2>Contact</h2>
 <p>Une question, ou un problème : écris au staff de ton serveur ou au propriétaire du bot sur Discord (Gab).</p>
 
-<p class="pied">Dernière mise à jour : 6 décembre 2026.</p>
+<p class="pied">Dernière mise à jour : 9 décembre 2026 (phase de test, rôle du staff).</p>
 </main>
 </body></html>
